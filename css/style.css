@@ -1,0 +1,70 @@
+body{
+font-family:Arial;
+background:#0f0f0f;
+color:white;
+}
+
+.navbar{
+background:black;
+}
+
+.navbar-brand{
+font-size:28px;
+font-weight:bold;
+color:#ff3c3c !important;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url("https://images.unsplash.com/photo-1554284126-aa88f22d8b74");
+background-size:cover;
+display:flex;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:65px;
+font-weight:bold;
+}
+
+.hero span{
+color:#ff3c3c;
+}
+
+.bmi{
+padding:70px 0;
+}
+
+.bmi-box{
+max-width:400px;
+margin:auto;
+background:#222;
+padding:30px;
+border-radius:10px;
+}
+
+.contact{
+padding:80px 0;
+background:#181818;
+}
+
+footer{
+background:black;
+padding:20px;
+text-align:center;
+}
+
+.booking{
+padding:80px 0;
+background:#181818;
+}
+
+.booking-box{
+max-width:450px;
+margin:auto;
+background:#222;
+padding:30px;
+border-radius:10px;
+}
